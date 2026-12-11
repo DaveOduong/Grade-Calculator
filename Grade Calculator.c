@@ -1,10 +1,18 @@
 #include <stdio.h>
 
 const char *get_grade(double score) {
-    if (score >= 90.0) return "A";
-    if (score >= 80.0) return "B";
-    if (score >= 70.0) return "C";
-    if (score >= 60.0) return "D";
+    if (score >= 93.0) return "A+";
+    if (score >= 87.0) return "A";
+    if (score >= 82.0) return "A-";
+    if (score >= 77.0) return "B+";
+    if (score >= 72.0) return "B";
+    if (score >= 67.0) return "B-";
+    if (score >= 62.0) return "C+";
+    if (score >= 57.0) return "C";
+    if (score >= 52.0) return "C-";
+    if (score >= 48.0) return "D+";
+    if (score >= 44.0) return "D";
+    if (score >= 40.0) return "D-";
     return "F";
 }
 
