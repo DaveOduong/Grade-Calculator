@@ -1,13 +1,21 @@
 # Grade Calculator
 
-A C program that calculates individual subject grades and determines the overall average and grade.
+A C program that calculates individual subject grades and determines the overall average and grade using a plus/minus grading scale.
 
 ### Grading Scale
-- **A:** 90–100
-- **B:** 80–89
-- **C:** 70–79
-- **D:** 60–69
-- **F:** Below 60
+- **A+:** 93–100
+- **A:** 87–92
+- **A-:** 82–86
+- **B+:** 77–81
+- **B:** 72–76
+- **B-:** 67–71
+- **C+:** 62–66
+- **C:** 57–61
+- **C-:** 52–56
+- **D+:** 48–51
+- **D:** 44–47
+- **D-:** 40–43
+- **F:** Below 40
 
 ### Uses
 - Calculating academic grades.
@@ -17,23 +25,23 @@ A C program that calculates individual subject grades and determines the overall
 ### Sample Output
 ```text
 How many subjects/scores (0-100)? 3
-Enter score 1 (0-100): 85
-  Score 1: 85.00 -> Grade B
-Enter score 2 (0-100): 92
-  Score 2: 92.00 -> Grade A
-Enter score 3 (0-100): 73
-  Score 3: 73.00 -> Grade C
+Enter score 1 (0-100): 95
+  Score 1: 95.00 -> Grade A+
+Enter score 2 (0-100): 88
+  Score 2: 88.00 -> Grade A
+Enter score 3 (0-100): 75
+  Score 3: 75.00 -> Grade B
 
-Average (0-100): 83.33 | Overall Grade: B
+Average (0-100): 86.00 | Overall Grade: A-
 ```
 
 ### Technical Details
 - **Language:** C
 - **Input:** Uses `scanf()` to read scores.
 - **Validation:** Rejects invalid counts and scores outside 0–100.
-- **Logic:** Uses conditional statements to assign grades.
-- **Function:** `get_grade()` determines the grade for each score.
-- **Calculation:** Computes the average using the total score divided by the number of subjects.
+- **Logic:** Uses conditional statements to assign plus/minus grades.
+- **Function:** `get_grade()` determines individual and overall grades.
+- **Calculation:** Computes the average across all subjects.
 
 ### Compile & Run
 ```bash
